@@ -65,8 +65,8 @@
 
         combo_settings {
             timeout-ms = <200>;
-            key-positions = <30 31>;
-            bindings = <&mo 7>;
+            key-positions = <32 33>;
+            bindings = <&mo 5>;
         };
 
         // left index & middle fingers (home-row)
@@ -74,7 +74,7 @@
 
         combo_func {
             bindings = <&mo 6>;
-            key-positions = <33 32>;
+            key-positions = <30 31>;
         };
     };
 
@@ -124,7 +124,7 @@
         };
 
         omarchy_layer {
-            label = "Accent";
+            label = "Omarchy";
             bindings = <
 &kp LS(LG(NUMBER_1))  &kp LG(LS(NUMBER_2))    &kp LG(LS(NUMBER_3))  &kp LS(LG(NUMBER_4))  &kp LG(LS(N5))     &kp LG(C_MUTE)  &kp LG(LC(LS(TAB)))  &kp LG(UP)     &kp LG(LC(TAB))  &kp LC(LS(LG(SPACE)))
 &kp LG(B)             &kp LG(SPACE)           &kp LG(LA(SPACE))     &kp LG(ESC)           &trans             &kp LG(EQUAL)   &kp LG(LEFT)         &kp LG(DOWN)   &kp LG(RIGHT)    &kp LC(LG(SPACE))
